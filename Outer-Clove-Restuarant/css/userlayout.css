@@ -1,0 +1,48 @@
+.userlayout {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    padding-bottom: 60px;
+    background-color: #FFD1DC; /* Pale pink color */
+
+    /* Additional styling for the inner content */
+    text-align: center;
+}
+
+.userlayout h3 {
+    font-size: 30px;
+    color: blueviolet;
+}
+
+.userlayout h3 span {
+    background: navy;
+    color: aqua;
+    border-radius: 5px;
+    padding: 0 15px;
+}
+
+.userlayout h1 {
+    font-size: 50px;
+    color: blueviolet;
+}
+
+.userlayout p {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.userlayout .btn {
+    display: inline-block;
+    padding: 10px 30px;
+    font-size: 20px;
+    background: aquamarine;
+    color: palevioletred;
+    margin: 0 5px;
+    text-transform: capitalize;
+}
+
+.userlayout .btn:hover {
+    background: navy;
+}

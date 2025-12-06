@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/reservation.css">
+   
+    <title>Reservation and Ordering - The Outer Clove Restaurant</title>
+ <style>
+    body {
+        font-family: 'Arial', sans-serif;
+        background-image: url(../images/reserveback.jpg);
+        margin: 0;
+        padding: 0;
+    }
+
+        #reservation-form {
+        background-color: paleturquoise;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        transition: box-shadow 0.3s ease-in-out;
+        margin: 0 auto;
+        max-width: 600px;
+    }
+
+    #reservation-form:hover {
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    }
+    nav a:hover {
+        color: #ffeb3b;
+    }
+
+    #reservation-form h2 {
+        text-align: center;
+    }
+
+    label {
+        display: block;
+        margin: 10px 0 5px;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 10px;
+        box-sizing: border-box;
+    }
+
+    button {
+        background-color: #835bd2;
+        color: #fff;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.3s ease-in-out;
+    }
+
+    button:hover {
+        background-color: #4a85d1;
+    }
+
+    /* Add a fade-in animation */
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+
+    #reservation-form {
+        animation: fadeIn 1s;
+    }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar (similar to home.html) -->
+    <nav>
+        <ul>
+            <li><a href="../html/home.htm">Home</a></li>
+            <li><a href="../html/aboutus.htm">About</a></li>
+            <li><a href="meal.php">Order</a></li>
+            <li><a href="../html/contactc.htm">Contact</a></li>
+            <li><a href="../html/reservation.php">Reservation</a></li>
+            <li><a href="menu.php">Menu</a></li>
+            <li><a href="../html/offers.htm">Explore More Offers</a></li>
+           
+            <li><a href="uregister.php">Register</a></li>
+            <li><a href="ulogin.php">Sign Up </a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- Reservation Form -->
+        <section id="reservation-form" class="box-style">
+            <form action="reservation.php" method="post" id="reservation-form">
+                <h2>Make a Reservation</h2>
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required>
+
+                <label for="date">Date:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="time">Time:</label>
+                <input type="time" id="time" name="time" required>
+
+                <label for="guests">Number of Guests:</label>
+                <input type="number" id="guests" name="guests" required>
+
+                <input type="submit" value="Make Reservation">
+            </form>
+        </section>
+    </div>
+
+</body>
+
+</html>

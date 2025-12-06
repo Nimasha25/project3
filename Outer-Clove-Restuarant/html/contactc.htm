@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/layout.css">
+   
+    
+    <title>Contact Us - The Outer Clove Restaurant</title>
+    
+  <style>
+ /* Reset some default styles for better consistency */
+
+    .container
+    {
+        background-image: url(../images/contactus.jpg);
+        background-size: cover;
+    }
+
+
+body, h1, h2, h3, p, ul, li, form {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Style the container */
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Style the form */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Style form labels */
+label {
+    margin-bottom: 8px;
+}
+
+/* Style form input fields and textarea */
+input,
+textarea {
+    padding: 8px;
+    margin-bottom: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Style the submit button */
+button {
+    padding: 10px;
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Style the "Visit Us" section */
+section.container h3 {
+    margin-top: 20px;
+}
+
+/* Style the "Visit Us" information */
+section.container p {
+    margin-bottom: 8px;
+}
+
+/* Style the footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #f1f1f1;
+}
+
+</style>
+</head>
+<body>
+    <header>
+        <h1>Contact Us</h1>
+        <nav>
+            <ul>
+
+                <li><a href="../html/home.htm">Home</a></li>
+                <li><a href="../html/aboutus.htm">About</a></li>
+                <li><a href="meal.php">Order</a></li>
+                <li><a href="../html/contactc.htm">Contact</a></li>
+                <li><a href="../html/reservation.php">Reservation</a></li>
+                <li><a href="menu.php">Menu</a></li>
+                <li><a href="../html/offers.htm">Explore More Offers</a></li>
+                <li><a href="ulogin.php">Sign Up </a></li>
+                <li><a href="uregister.php">Register</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <section class="container">
+        <h2>Get In Touch</h2>
+        <p>
+            We value your feedback and inquiries. Feel free to reach out to us using the contact details below.
+        </p>
+        
+        <h3>Contact Information</h3>
+        <p>Email: info@theouterclove.com</p>
+        <p>Phone: +94-766023304</p>
+
+        <h3>Visit Us</h3>
+        <p>
+            The Outer Clove Restaurant<br>
+            No/33,<br>
+            King's Street, Kandy<br>
+            20800
+        </p>
+
+        <h3>Send Us a Message</h3>
+        <form action="process_contact.php" method="post">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Your Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Your Message:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2023 The Outer Clove Restaurant. All rights reserved.</p>
+    </footer>
+</body>
+</html>

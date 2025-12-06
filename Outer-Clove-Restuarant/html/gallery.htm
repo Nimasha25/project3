@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/gallery.css">
+    <title>The Outer Clove Restaurant - Gallery</title>
+
+    <style>
+         body {
+            background-image: url(../images/galleryback.jpg);
+background-size: cover;
+    
+        }
+        header {
+            background-color: #888080; /* Ash color, adjust as needed */
+            padding: 10px; /* Add padding as needed */
+        }
+        
+header li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+header a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: white;
+    border: 1px solid white; /* Border style, adjust color and thickness as needed */
+    border-radius: 5px; /* Optional: add rounded corners */
+    transition: background-color 0.3s ease; /* Add smooth transition on hover */
+}
+
+header a:hover {
+    background-color: rgba(255, 255, 255, 0.2); /* Adjust background color and opacity on hover */
+}
+
+        
+        .gallery-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between; /* Adjust as needed */
+            text-decoration-color: aliceblue;
+        }
+    
+        .gallery-item {
+            width: calc(48% - 10px); /* Adjust the width and margin as needed */
+            margin: 5px;
+            box-sizing: border-box;
+            position: relative;
+        }
+    
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border: 2px solid #aba3a3; /* Border style, adjust color and thickness as needed */
+            border-radius: 5px; /* Optional: add rounded corners */
+        }
+    
+        .caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(204, 170, 204, 0.7); /* Adjust background color and opacity as needed */
+            color: #000000; /* Adjust text color as needed */
+            padding: 10px;
+            box-sizing: border-box;
+        }
+    </style>
+    
+
+</head>
+
+<body>
+    <header>
+        <!-- Header content, navigation, etc. -->
+        <li><a href="../html/home.htm">Home</a></li>
+                <li><a href="../html/aboutus.htm">About</a></li>
+                <li><a href="meal.php">Order</a></li>
+                <li><a href="../html/contactc.htm">Contact</a></li>
+                <li><a href="../html/reservation.php">Reservation</a></li>
+                <li><a href="menu.php">Menu</a></li>
+                <li><a href="../html/offers.htm">Explore More Offers</a></li>
+                <li><a href="ulogin.php">Sign Up </a></li>
+    </header>
+
+    <div class="container">
+        <section id="gallery">
+            <h2>Photo Gallery of OC Rrestuarant</h2>
+            <h3>Enjoy our foods and nature freely!!!</h3>
+            <div class="gallery-container">
+                <div class="gallery-item">
+                    <img src="../images/extpin1.jpg" alt="Gallery Image 1">
+                    <div class="caption">Night Entering View</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/extpin4.jpg" alt="Gallery Image 2">
+                    <div class="caption">Main Lobby Area View</div>
+                </div>
+                <!-- Add more gallery items as needed -->
+            </div>
+
+            <div class="gallery-container">
+                <div class="gallery-item">
+                    <img src="../images/foodcourtpin2.jpg" alt="Gallery Image 1">
+                    <div class="caption">Dark area food court View</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/intpin2.jpg" alt="Gallery Image 2">
+                    <div class="caption">Day time cafeteria view</div>
+                </div>
+                <!-- Add more gallery items as needed -->
+            </div>
+        
+            <div class="gallery-container">
+                <div class="gallery-item">
+                    <img src="../images/diningpin3.jpg" alt="Gallery Image 1">
+                    <div class="caption">Small Dining area View in Dessert Picking</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/vipreservations.jpg" alt="Gallery Image 2">
+                    <div class="caption">Vip Reservation Area</div>
+                </div>
+                <!-- Add more gallery items as needed -->
+            </div>
+           
+            <div class="gallery-container">
+                <div class="gallery-item">
+                    <img src="../images/reservation1.jpg" alt="Gallery Image 1">
+                    <div class="caption">Reservation Areas</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/reservation2.jpg" alt="Gallery Image 2">
+                    <div class="caption">Reservation Area Outdoor</div>
+                </div>
+                <!-- Add more gallery items as needed -->
+            </div>
+            
+            <div class="gallery-container">
+                <div class="gallery-item">
+                    <img src="../images/barlounge.jpg" alt="Gallery Image 1">
+                    <div class="caption">Bar Lounge</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/backyard.jpg" alt="Gallery Image 2">
+                    <div class="caption">Back Yard</div>
+                </div>
+                <!-- Add more gallery items as needed -->
+            </div>
+
+        </section>
+    </div>
+
+    <footer>
+    
+        <p>&copy; 2023 The Outer Clove Restaurant. All rights reserved.</p>
+    </footer>
+>
+    
+    <!-- Add a script for the lightbox functionality -->
+    <script src="../js/lightbox.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/reservation.css">
+    <link rel="stylesheet" href="../css/menu.css">
+    <link rel="stylesheet" href="../css/about.css">
+    <link rel="stylesheet" href="../css/ordertypes.css">
+    <link rel="stylesheet" href="../css/gallery.css">
+    <link rel="stylesheet" href="../css/user.css">
+
+    <title>The Outer Clove Restaurant</title>
+    <style>
+        .box-frame
+        {
+            background-image: url(../images/servicesback.jpg);
+            background-size: cover;
+            font-weight: bold;
+        }
+    </style>
+    <style>
+        body
+        {
+          background-image: url(../images/extpin2.jpg);
+        }
+    </style>
+    <style>
+        .quick-links
+        {
+          background-image: url(../images/sparkle.jpg);
+          background-size: cover;
+        }
+
+        .hero img:hover {
+        transform: scale(1.1); /* Adjust the scale factor as needed */
+        transition: transform 0.3s ease-in-out; /* Add a smooth transition effect */
+    }
+
+    /* Add this style for animation on text in the hero section */
+    .hero-text {
+        opacity: 0; /* Set initial opacity to 0 */
+        transition: opacity 0.5s ease-in-out; /* Add a smooth transition effect */
+    }
+
+    /* Add this style for animation on text when the hero section is hovered */
+    .hero:hover .hero-text {
+        opacity: 1;
+    }
+
+    /* Add this style for animation on the h2 and p elements in the hero section */
+    .hero h2,
+    .hero p {
+        animation: fadeInUp 0.5s ease-in-out; /* Adjust the animation duration and timing function as needed */
+        opacity: 1;
+    }
+
+    /* Keyframes for fadeInUp animation */
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(20px); /* Adjust the initial Y translation as needed */
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* Add this style for image scaling on hover */
+    .box-frame .service-item:hover .box-image img {
+        transform: scale(1.1); /* Adjust the scale factor as needed */
+        transition: transform 0.3s ease-in-out; /* Add a smooth transition effect */
+    }
+
+    /* Add this style for animation on text */
+    .box-frame .service-item:hover h3,
+    .box-frame .service-item:hover p {
+        animation: fadeInUp 0.5s ease-in-out; /* Adjust the animation duration and timing function as needed */
+        opacity: 1;
+    }
+
+    /* Keyframes for fadeInUp animation */
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(20px); /* Adjust the initial Y translation as needed */
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .hello {
+    position: right;
+    height: auto;
+    left: 0;
+    width: 250px;
+    transition: transform 0.3s ease-in-out;
+    animation: rotateAnimation 0.5s ease-in-out infinite alternate;
+}
+
+.news-container {
+            margin-top: 20px;
+        }
+
+        .news-item {
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin-bottom: 15px;
+            background-color: #fff; /* Set your preferred background color */
+            border-radius: 5px;
+        }
+
+.hello:hover {
+    transform: rotate(10deg); /* You can adjust the rotation angle or use other transform properties */
+}
+.logo img
+{
+ height: 150px;
+ margin-right: 20px;
+ float: left;
+ transition: transform 0.3s ease-in-out;
+ 
+}
+.logo img:hover {
+        transform: rotate(10deg); /* You can adjust the rotation angle or use other transform properties */
+    }
+
+    </style>
+</head>
+<body>
+      
+    
+    <header>
+        <div class="logo">
+            <img src="../images/logo.jpg" alt="Restaurant">
+        </div>
+       
+        <h1>Welcome to The Outer Clove</h1>
+        <div id="top"></div>
+       
+        <nav>
+            <ul>
+                <li><a href="../html/home.htm">Home</a></li>
+                <li><a href="../html/aboutus.htm">About</a></li>
+                <li><a href="meal.php">Order</a></li>
+                <li><a href="../html/contactc.htm">Contact</a></li>
+                <li><a href="../html/reservation.php">Reservation</a></li>
+                <li><a href="menu.php">Menu</a></li>
+                <li><a href="../html/offers.htm">Explore More Offers</a></li>
+                
+                <li><a href="ulogin.php">Sign in</a></li>
+               
+               
+                
+
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Section: Promotions and Offers -->
+    <section id="promotions" class="home-section">
+        <h2>Current Promotions and Offers</h2>
+        <p>Explore our latest promotions and special offers.</p>
+
+        <div class="promotion">
+            <h3>Special Weekend Deal</h3>
+            <p>Enjoy our exclusive weekend deal with a 20% discount on 
+                selected items. Hurry, offer ends soon!</p>
+        </div>
+        <div class="promotion">
+            <h3>Happy Hour Delights</h3>
+            <p>Join us for happy hour from 4 PM to 7 PM every weekday and savor
+                 discounted drinks and appetizers.</p>
+        </div>
+        
+    </section>
+     
+    </section>
+
+    <!-- High-Quality Visuals and Descriptions -->
+    <section id="services">
+        <h2>Our Services</h2>
+        
+        <p>Discover the exceptional services we offer at The Outer Clove Restaurant.</p>
+
+        <!-- Box Frame for Catering for Events -->
+        <div class="box-frame">
+            <div class="service-item">
+                <h3>Catering for Events</h3>
+                <p>Make your events memorable with our catering services. We offer a diverse menu tailored to your needs.</p>
+                <div class="box-content">
+                    <div class="box-image">
+                        <img src="../images/cateringpin2.jpg" alt="Catering for Events">
+                        
+                    </div>
+                </div>
+            </div>
+             
+            <div class="service-item">
+                <h3>Dining</h3>
+                <p>Grab your favorite dishes to go! enjoy the meals</p>
+                <div class="box-content">
+                    <div class="box-image">
+                        <img src="../images/newdiningpin.jpg" alt="Dining Services">
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Box Frame for Takeout -->
+            <div class="service-item">
+                <h3>Takeout</h3>
+                <p>Grab your favorite dishes to go! </p>
+                <div class="box-content">
+                    <div class="box-image">
+                        <img src="../images/takeoutpin.jpg" alt="Takeout Services">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Box Frame for Delivery -->
+            <div class="service-item">
+                <h3>Delivery</h3>
+                <p>We deliver delicious meals to your doorstep....Place your Order soon!!!</p>
+                <div class="box-content">
+                    <div class="box-image">
+                        <img src="../images/doorstepdelivery.jpg" alt="Delivery Services">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hero section -->
+    <section class="hero">
+        <img src="../images/intpin1.jpg" alt="Restaurant Interior">
+        <div class="hero-text">
+            <h2>Experience Culinary Delights</h2>
+            <p>Discover a world of flavors at The Outer Clove Restaurant. Taste on your toungue with Uncommon Flavors </p>
+        </div>
+    </section>
+
+    <!-- Other Images section -->
+    <section class="other-images">
+        <div class="image-with-text">
+            <img src="../images/extpin4.jpg" alt="Restaurant Exterior">
+            <div class="image-text-overlay">
+                <h2>Enjoy the Nature</h2>
+                <p>Enjoy your Day With Us.</p>
+            </div>
+        </div>
+        <div class="image-with-text">
+            <img src="../images/foodcourtpin2.jpg" alt="Food Court Design View">
+            <div class="image-text-overlay">
+                <h2>Grab your favourite place on your favor</h2>
+                <p>Place your favors with us soon!!!</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="news"  class="home-section">
+        <h2>Clove News</h2>
+
+    <div class="news-container">
+        <!-- Display existing news articles -->
+        
+            <div class="news-item">
+                <h3>New Year's Eve at Quay</h3>
+                <p>Special Event</p>
+                <small>New year Eve at quay sunday 25th December 2023 for Christmas Celebration</small>
+            </div>
+
+            <div class="news-item">
+                <h3>Awards La LISTE 1000</h3>
+                <p>LA liste top 1000 Restaurant 2024. We are honoured to have taken out</p>
+                <small>Experience unforgatable service and a signature five courses</small>
+            </div>
+        
+        </div>
+
+    </section>
+
+     <!-- Section: Quick Links -->
+    
+     <section id="quick-links" class="home-section">
+        <h2>Quick Links</h2>
+        <ul>
+            <li><a href="menu.php">View Menu</a></li>
+            <li><a href="../html/offers.htm">Explore Offers</a></li>
+            <li><a href="../html/reservation.php">Reservation</a></li>
+            <li><a href="../html/special.html">Specials </a></li>
+            <li><a href="../html/gallery.htm">Gallery</a></li>
+            <li><a href="uregister.php">Register</a></li>
+        </ul>
+    </section>
+
+    <footer>
+    
+        <p>&copy; 2023 The Outer Clove Restaurant. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

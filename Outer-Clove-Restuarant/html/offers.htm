@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/layout.css"> <!-- Link to your CSS file for styling -->
+    <title>Offers - The Outer Clove Restaurant</title>
+
+    <style>
+    body
+    {
+      background-image: url(../images/offersbackg.jpg);
+      background-size: cover;
+    }
+</style>
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar (similar to home.html) -->
+    <nav>
+        <ul>
+            <li><a href="../html/home.htm">Home</a></li>
+            <li><a href="../html/aboutus.htm">About</a></li>
+            <li><a href="meal.php">Order</a></li>
+            <li><a href="../html/contactc.htm">Contact</a></li>
+            <li><a href="../html/reservation.php">Reservation</a></li>
+            <li><a href="menu.php">Menu</a></li>
+            <li><a href="../html/offers.htm">Explore More Offers</a></li>
+            <li><a href="ulogin.php">Sign Up </a></li>
+            <!-- Add more navigation items as needed -->
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- Offers Section -->
+        <section id="offers">
+            <h2>Current Offers</h2>
+
+            <!-- Offer 1: Discount on Korean Delight -->
+            <div class="offer">
+                <img src="../images/ramen.jpg" alt="Korean Delight">
+                <div class="offer-details">
+                    <h3>Korean Delight</h3>
+                    <p>Experience the flavors of Korea with our special Korean Delight menu.</p>
+                    <p>Options: Cheese or Spicy</p>
+                    <button onclick="reserveOffer('korean_delight')">Reserve Now</button>
+                    <button onclick="checkAvailability('korean_delight')">Check Availability</button>
+                    <button onclick="checkPrices('korean_delight')">Prices</button>
+                </div>
+            </div>                                                                                                         
+
+            <!-- Offer 2: Family Meal Deal -->
+            <div class="offer">
+                <img src="../images/combo.jpg" alt="Family Meal Deal">
+                <div class="offer-details">
+                    <h3>Family Meal Deal</h3>
+                    <p>Enjoy a special meal package for the whole family. Limited time offer!</p>
+                    <button onclick="reserveOffer('family_meal')">Reserve Now</button>
+                    <button onclick="checkAvailability('korean_delight')">Check Availability</button>
+                    <button onclick="checkPrices('korean_delight')">Prices</button>
+                </div>
+            </div>
+
+            <!-- Add more offers as needed -->
+
+            <div class="offer">
+                <img src="../images/burger.jpg" alt="Family Meal Deal">
+                <div class="offer-details">
+                    <h3>Family combo pack</h3>
+                    <p>Enjoy a special meal package for the whole family. Limited time offer!</p>
+                    <button onclick="reserveOffer('family_meal')">Reserve Now</button>
+                    <button onclick="checkAvailability('korean_delight')">Check Availability</button>
+                    <button onclick="checkPrices('korean_delight')">Prices</button>
+                </div>
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script> <!-- Link to your JavaScript file for additional functionality -->
+
+</body>
+
+</html>

@@ -1,0 +1,44 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    
+}
+
+
+
+/* Style for bold text on top of the picture */
+.bold-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+
+/* About section */
+.about-section {
+    padding: 20px;
+    margin: 20px;
+    background-color: #fff;
+    border: 2px solid #3498db; /* Light Blue border */
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.about-section h2 {
+    color: #333;
+    text-align: center;
+}
+
+.about-section p {
+    margin-bottom: 15px;
+}
+
+/* Add additional styling as needed */

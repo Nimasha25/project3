@@ -1,0 +1,132 @@
+/* General layout styles */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: midnightblue;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    background-color: midnightblue;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block; /* Use inline-block for better styling and spacing */
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Quick Links section styles */
+#quick-links {
+    background-color: #f4f4f4;
+    padding: 20px;
+    margin-top: 20px;
+    background-image: url(../images/sparkle.jpg);
+}
+
+#quick-links ul {
+    list-style: none;
+}
+
+#quick-links ul li {
+    margin-bottom: 10px;
+}
+
+/* Promotions and Offers section styles */
+#promotions {
+    background-color: #f9f9f9;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.promotion {
+    margin-bottom: 20px;
+}
+
+/* Services section styles */
+#services {
+    margin-top: 20px;
+}
+
+.service-item {
+    margin-bottom: 30px;
+}
+
+/* Hero section styles */
+.hero {
+    position: relative;
+    margin-top: 20px;
+}
+
+.hero img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+    font-weight: bold;
+}
+
+/* Other Images section styles */
+.other-images {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.image-with-text {
+    flex: 1;
+    position: relative;
+}
+
+.image-with-text img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.image-text-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+    font-weight: bold;
+}
+
+/* Footer styles */
+footer {
+    background-color: #333333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+}
